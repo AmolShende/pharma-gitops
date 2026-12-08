@@ -18,7 +18,7 @@ ingress:
   annotations:
     # Set to "true" when TLS certificate is configured
     nginx.ingress.kubernetes.io/ssl-redirect: "false"
-  host: a60d56049241343ed8396d21db56adc7-38bc3556c3844687.elb.us-east-1.amazonaws.com
+  host: 127.0.0.1:8080
   path: /
   pathType: Prefix
 
